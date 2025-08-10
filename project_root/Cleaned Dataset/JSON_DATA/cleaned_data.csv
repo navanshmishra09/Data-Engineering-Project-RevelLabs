@@ -1,0 +1,101 @@
+order_id,product_code,qty,price_per_unit,sale_date,customer_name,location,order_status
+ORD069,PROD037,32,455.18,30-10-2024,Hannah Gomez,Berlin,Cancelled
+ORD100,PROD014,87,245.46,07-05-2025,Anna Bailey,Delhi,Cancelled
+ORD049,PROD010,57,255.76,13-12-2024,Jason Brown,Dubai,Cancelled
+ORD080,PROD020,46,197.18,18-06-2025,Michael Stewart,Dubai,Cancelled
+ORD046,PROD001,48,471.38,27-02-2025,James Barnes,London,Cancelled
+ORD067,PROD015,80,174.93,21-11-2024,Kenneth Joseph,London,Cancelled
+ORD023,PROD017,19,440.37,08-08-2024,Stephanie Thompson,Mumbai,Cancelled
+ORD062,PROD008,81,202.39,26-03-2025,Elizabeth Williams,Mumbai,Cancelled
+ORD074,PROD005,42,412.86,05-10-2024,Wanda Andrews,Mumbai,Cancelled
+ORD085,PROD048,9,320.23,27-11-2024,James Williams,Mumbai,Cancelled
+ORD089,PROD015,3,374.14,16-07-2025,Emily Miller,Mumbai,Cancelled
+ORD029,PROD026,83,442,13-03-2025,Eric Moore,New York,Cancelled
+ORD045,PROD001,80,373.24,14-01-2025,Kevin Meyer,New York,Cancelled
+ORD047,PROD020,52,222.8,17-04-2025,Michael Petersen,New York,Cancelled
+ORD035,PROD004,98,262.38,21-10-2024,Marvin Perry,Paris,Cancelled
+ORD088,PROD028,73,274.39,21-02-2025,Kevin Nunez,Paris,Cancelled
+ORD005,PROD036,39,88.74,07-05-2025,Amanda Lopez,Sydney,Cancelled
+ORD040,PROD031,91,416.8,12-09-2024,John Bowen,Sydney,Cancelled
+ORD071,PROD029,39,344.36,30-10-2024,Brenda Watson,Toronto,Cancelled
+ORD097,PROD029,94,149.85,11-04-2025,Denise Lewis,Toronto,Cancelled
+ORD034,PROD015,61,134.41,28-05-2025,Sara Vaughn,Delhi,Completed
+ORD042,PROD018,20,187.21,01-03-2025,Lori Burton,Delhi,Completed
+ORD082,PROD049,97,76.06,24-11-2024,Donna Gould,Delhi,Completed
+ORD026,PROD002,61,439.98,05-04-2025,Christian Stone,Dubai,Completed
+ORD057,PROD004,64,192.06,07-04-2025,Bradley Lee,London,Completed
+ORD070,PROD011,4,484.62,09-01-2025,Adam Daniel,London,Completed
+ORD092,PROD039,77,195.92,17-03-2025,Linda Mccoy,Mumbai,Completed
+ORD096,PROD018,25,226.35,08-04-2025,Robert Crawford,Mumbai,Completed
+ORD002,PROD046,25,257.46,14-09-2024,Jason Crawford,New York,Completed
+ORD021,PROD002,8,41.42,10-02-2025,Amy Smith,New York,Completed
+ORD066,PROD038,42,425.19,02-01-2025,Wendy Harris,New York,Completed
+ORD014,PROD027,96,88.08,29-09-2024,Amber Simpson,Paris,Completed
+ORD016,PROD038,91,182.61,04-06-2025,Michelle Mitchell,Paris,Completed
+ORD054,PROD046,19,366.95,11-10-2024,Evelyn Aguilar,Paris,Completed
+ORD075,PROD048,55,106.5,03-02-2025,Samantha Flores,Paris,Completed
+ORD041,PROD003,55,462.23,13-06-2025,Christopher Dickson,Sydney,Completed
+ORD063,PROD020,97,205.46,22-08-2024,James Williams,Sydney,Completed
+ORD064,PROD044,75,464.95,08-05-2025,Debra Leonard,Sydney,Completed
+ORD079,PROD034,66,406.33,05-06-2025,Patricia Taylor,Sydney,Completed
+ORD086,PROD028,90,243.39,03-07-2025,Cassidy Harper,Sydney,Completed
+ORD083,PROD042,92,440.93,31-07-2024,Heidi Rivas,Tokyo,Completed
+ORD008,PROD037,58,378.29,09-05-2025,Michael Taylor,Toronto,Completed
+ORD013,PROD023,39,88.34,01-11-2024,Christine Roberts,Toronto,Completed
+ORD019,PROD046,81,324.05,04-08-2024,Anthony Romero,Toronto,Completed
+ORD039,PROD044,17,129.39,22-02-2025,Brittney Clements,Toronto,Completed
+ORD093,PROD045,17,387.54,13-07-2025,Alison Neal,Toronto,Completed
+ORD095,PROD033,100,315.18,30-01-2025,Sean Williams,Toronto,Completed
+ORD027,PROD031,78,222.88,31-08-2024,Kevin Newman,Berlin,Pending
+ORD030,PROD040,66,375.59,25-08-2024,Mallory Humphrey,Berlin,Pending
+ORD065,PROD041,75,124,12-06-2025,Michael Perry,Berlin,Pending
+ORD028,PROD025,52,25.3,11-09-2024,Justin Collins,Delhi,Pending
+ORD043,PROD018,57,200.83,20-07-2025,Trevor Mason,Delhi,Pending
+ORD099,PROD010,80,329.3,28-08-2024,Michael Gallagher,Delhi,Pending
+ORD006,PROD016,92,214.14,10-12-2024,Aaron Rios,Dubai,Pending
+ORD025,PROD042,97,35.08,18-11-2024,Deborah Bowman,Dubai,Pending
+ORD052,PROD048,8,333.37,15-03-2025,Alicia Norman,Dubai,Pending
+ORD055,PROD036,82,276.84,22-04-2025,Douglas Thompson,Dubai,Pending
+ORD031,PROD041,74,276.39,22-08-2024,Ashlee Guzman,London,Pending
+ORD091,PROD021,72,268.06,28-02-2025,Shannon Henderson,London,Pending
+ORD010,PROD005,86,119.26,02-08-2024,Kevin Contreras,Mumbai,Pending
+ORD058,PROD016,67,409.36,13-12-2024,Destiny Hess,Mumbai,Pending
+ORD059,PROD049,57,437.53,06-08-2024,Kevin Mccarty,Mumbai,Pending
+ORD068,PROD029,58,237.16,30-07-2024,Chelsea Brown,Mumbai,Pending
+ORD012,PROD029,40,435.67,22-02-2025,Kenneth Bradley,New York,Pending
+ORD078,PROD039,78,382.85,15-11-2024,Paul Curtis,New York,Pending
+ORD024,PROD050,47,95.23,16-06-2025,Justin Brady,Paris,Pending
+ORD051,PROD012,12,165.98,10-09-2024,Michael English,Paris,Pending
+ORD053,PROD033,36,318.77,07-06-2025,Evelyn Henderson,Paris,Pending
+ORD081,PROD006,75,414.42,23-12-2024,Vicki Morgan,Paris,Pending
+ORD022,PROD019,2,309.39,08-05-2025,Steven Walker,Sydney,Pending
+ORD098,PROD021,51,29.37,05-07-2025,Sarah Mills MD,Sydney,Pending
+ORD073,PROD029,19,314.91,24-12-2024,Lindsey Miller,Tokyo,Pending
+ORD004,PROD015,86,308.09,08-04-2025,Valerie Cruz,Toronto,Pending
+ORD009,PROD010,45,132.95,29-07-2025,Craig Martinez,Toronto,Pending
+ORD020,PROD014,48,262.28,08-04-2025,Richard Maldonado,Toronto,Pending
+ORD032,PROD003,99,476.93,25-10-2024,Michael Moore,Toronto,Pending
+ORD077,PROD042,23,75.21,15-03-2025,Cassandra Ford,Toronto,Pending
+ORD007,PROD036,54,262.03,21-10-2024,Timothy Flynn,Berlin,Shipped
+ORD038,PROD031,92,237.7,05-03-2025,James Santos,Berlin,Shipped
+ORD076,PROD013,4,153.35,01-05-2025,Brian Rogers MD,Berlin,Shipped
+ORD018,PROD023,17,336.99,18-02-2025,Robert Cabrera,Delhi,Shipped
+ORD050,PROD030,30,302.96,20-02-2025,George Keller MD,Delhi,Shipped
+ORD061,PROD015,1,491.61,27-04-2025,Francisco Lee DDS,Delhi,Shipped
+ORD015,PROD019,65,276.05,23-09-2024,Ashley Vazquez,Dubai,Shipped
+ORD048,PROD049,69,158.13,22-06-2025,David Reed,Dubai,Shipped
+ORD094,PROD047,55,46.94,28-07-2025,Michael Stone,Dubai,Shipped
+ORD001,PROD036,10,184.25,11-02-2025,Joyce Flores,Mumbai,Shipped
+ORD072,PROD007,11,25.16,31-10-2024,Kathleen Diaz,Mumbai,Shipped
+ORD090,PROD016,68,495.5,12-08-2024,Craig Sandoval,New York,Shipped
+ORD003,PROD020,94,160.16,12-02-2025,Mary Archer,Paris,Shipped
+ORD011,PROD038,64,231.39,26-01-2025,Brittney Perez,Paris,Shipped
+ORD084,PROD027,43,301.42,10-02-2025,Scott Morrison,Paris,Shipped
+ORD060,PROD026,18,44.76,29-12-2024,Thomas Holmes,Sydney,Shipped
+ORD017,PROD009,73,303.74,21-12-2024,Melissa Evans,Tokyo,Shipped
+ORD033,PROD034,53,292.61,09-04-2025,Laurie Lam,Tokyo,Shipped
+ORD044,PROD021,89,139.28,25-02-2025,Paula Green DVM,Tokyo,Shipped
+ORD087,PROD029,23,72.57,21-02-2025,Allison Hayes,Tokyo,Shipped
+ORD036,PROD038,32,199.22,22-01-2025,Brett Miller,Toronto,Shipped
+ORD037,PROD036,20,251.55,30-10-2024,Zachary Wright,Toronto,Shipped
+ORD056,PROD012,6,61.6,01-02-2025,Michelle Moyer,Toronto,Shipped

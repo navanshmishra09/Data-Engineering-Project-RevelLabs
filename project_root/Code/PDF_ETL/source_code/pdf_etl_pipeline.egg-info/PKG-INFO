@@ -1,0 +1,7 @@
+Metadata-Version: 2.2
+Name: pdf_etl_pipeline
+Version: 0.1
+Requires-Dist: apache-beam[gcp]
+Requires-Dist: tabula-py==2.7.0
+Requires-Dist: pandas
+Dynamic: requires-dist

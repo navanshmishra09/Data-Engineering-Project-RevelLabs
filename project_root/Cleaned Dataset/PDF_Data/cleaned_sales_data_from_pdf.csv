@@ -1,0 +1,91 @@
+Order_ID,Product_Code,Qty,Price_Per_Unit,Sale_Date,Customer_Name,Location,Order_Status
+ORD001,PROD004,1,373.36,2025-04-06,Patrick Sanchez,Houston,Pending
+ORD002,PROD005,4,341.58,2024-09-24,Megan Mcclain,Los Angeles,Cancelled
+ORD003,PROD002,1,55.91,2024-09-03,Amanda Davis,Houston,Completed
+ORD005,PROD015,19,146.31,2025-04-10,Jennifer Cole,New York,Pending
+ORD006,PROD014,11,146.16,2024-11-17,Abigail Shaffer,Houston,Shipped
+ORD007,PROD004,3,196.16,2025-04-29,Donald Lewis,Delhi,Shipped
+ORD008,PROD020,9,405.49,2025-05-24,Brandon Davis,Mumbai,Completed
+ORD009,PROD013,3,280.5,2025-06-26,Dennis Williams,Delhi,Pending
+ORD010,PROD003,2,334.02,2025-01-26,Valerie Gray,Phoenix,Completed
+ORD011,PROD008,4,196.26,2025-03-03,Mark Mcclure,Mumbai,Shipped
+ORD012,PROD006,12,184.08,2024-12-19,Michele William,Phoenix,Completed
+ORD013,PROD020,6,271.73,2024-10-28,Victoria Wyatt,Houston,Pending
+ORD014,PROD015,13,142.27,2025-07-03,Donald Reid,Houston,Shipped
+ORD015,PROD002,8,412.68,2024-12-20,Henry Santiago,Delhi,Cancelled
+ORD016,PROD009,3,113.38,2025-04-30,Maria Lynch,Delhi,Pending
+ORD017,PROD016,13,443.49,2024-10-06,Danielle Ford,Mumbai,Completed
+ORD018,PROD009,5,130.85,2024-11-13,Margaret Hawkin,Phoenix,Cancelled
+ORD019,PROD019,13,187.38,2025-06-24,Amy Underwood,Chicago,Cancelled
+ORD020,PROD003,2,431.94,2025-06-09,Derek Clark,Chicago,Pending
+ORD021,PROD014,20,41.13,2025-03-09,Emily Rios,Bangalore,Cancelled
+ORD022,PROD017,9,485.83,2025-01-01,Maria Thomas,New York,Completed
+ORD023,PROD018,9,386.61,2024-09-24,Justin Baker,Delhi,Completed
+ORD024,PROD010,14,87.5,2025-03-16,Kevin Cox,New York,Shipped
+ORD025,PROD017,6,258.76,2024-09-23,Ann Williams,Los Angeles,Shipped
+ORD026,PROD017,20,107.47,2024-09-12,Christopher Bec,Delhi,Pending
+ORD027,PROD018,17,460.06,2025-03-20,James Ferrell,Delhi,Cancelled
+ORD028,PROD001,4,465.26,2025-02-22,Juan Dunlap,Phoenix,Pending
+ORD030,PROD016,3,489.21,2024-11-12,Gina Carter,Chicago,Pending
+ORD031,PROD016,18,90.91,2024-10-01,Troy Liu,Bangalore,Pending
+ORD032,PROD018,7,359.34,2024-11-11,Pamela Romero,Bangalore,Shipped
+ORD033,PROD015,17,231.23,2024-09-11,Elizabeth Fowle,Houston,Pending
+ORD034,PROD003,11,20.31,2025-03-25,James Martin,Houston,Pending
+ORD036,PROD003,2,431.22,2025-02-06,Timothy Koch,Los Angeles,Pending
+ORD037,PROD009,16,114.98,2025-06-19,Cynthia Allen,Chicago,Cancelled
+ORD038,PROD008,16,405.67,2025-03-09,Angelica Tucker,Houston,Completed
+ORD039,PROD004,14,183.61,2024-08-27,kim martinez,Bangalore,Cancelled
+ORD040,PROD002,4,39.7,2025-04-14,Joshua Baker,Delhi,Completed
+ORD041,PROD008,7,103.2,2025-07-05,Tracey Hickman,Mumbai,Pending
+ORD042,PROD014,6,146.49,2025-05-21,Christina Colli,Houston,Completed
+ORD043,PROD015,18,57.98,2025-04-18,Jessica Holmes,New York,Completed
+ORD045,PROD013,2,90.67,2025-03-04,Daniel Jones,New York,Cancelled
+ORD046,PROD009,15,149.77,2025-04-03,austin johnson,Mumbai,Pending
+ORD047,PROD007,10,116.67,2024-12-07,David Caldwell,New York,Completed
+ORD048,PROD011,2,34.57,2024-10-23,Miranda Khan,Mumbai,Pending
+ORD049,PROD002,17,49.25,2025-03-12,Richard Aguirre,Chicago,Completed
+ORD051,PROD004,19,130.65,2025-01-07,Nicholas Nunez,New York,Completed
+ORD053,PROD007,11,126.96,2025-07-01,Corey Herrera,Bangalore,Pending
+ORD054,PROD010,15,164.93,2024-09-24,donald wright,Los Angeles,Completed
+ORD055,PROD015,20,499.24,2025-07-25,Robert Chase,Los Angeles,Completed
+ORD057,PROD003,8,191.07,2024-09-06,Sarah Martin,Chicago,Cancelled
+ORD058,PROD018,10,309.72,2025-02-05,Dr. Steven Mart,New York,Shipped
+ORD059,PROD004,5,139.59,2024-08-01,Mrs. Rachel Gib,Los Angeles,Pending
+ORD060,PROD009,10,306.37,2025-01-12,Monica Logan.,Delhi,Completed
+ORD061,PROD009,17,249.38,2025-04-15,Brittney Philli,New York,Completed
+ORD062,PROD014,9,31.6,2024-08-23,Kimberly Adkins,Delhi,Pending
+ORD064,PROD004,3,473.07,2025-02-23,Tyler Miller,Chicago,Completed
+ORD065,PROD012,19,280.74,2024-10-12,Barry Hensley,Bangalore,Pending
+ORD066,PROD002,10,188.68,2025-01-04,Steve Sanchez,New York,Shipped
+ORD067,PROD007,8,336.8,2025-03-19,Bradley Sandova,Delhi,Cancelled
+ORD068,PROD020,5,463.62,2025-03-08,Taylor Harris,Houston,Pending
+ORD069,PROD006,14,22.15,2025-05-06,derek anderson,Delhi,Cancelled
+ORD070,PROD008,9,88.01,2025-04-08,eugene walton,Los Angeles,Cancelled
+ORD071,PROD002,16,118.99,2024-08-29,Marc Hart,Mumbai,Shipped
+ORD072,PROD010,8,119.23,2024-09-08,Daniel Baker,Houston,Cancelled
+ORD073,PROD011,9,433.53,2025-07-29,Benjamin Sanche,Phoenix,Shipped
+ORD074,PROD017,13,342.96,2024-11-19,Roy Warner,Delhi,Completed
+ORD075,PROD004,9,97.5,2025-03-26,Dr. Kendra Cont,Phoenix,Completed
+ORD076,PROD004,20,222.94,2025-03-04,Matthew Mcmilla,Delhi,Cancelled
+ORD077,PROD020,17,66.67,2024-09-22,Steve Newton,Houston,Shipped
+ORD078,PROD002,14,10.83,2024-09-30,larry robbins,Houston,Shipped
+ORD079,PROD014,3,474.95,2024-10-19,Sarah Wagner,Delhi,Shipped
+ORD080,PROD004,10,258.49,2024-11-06,Sarah Davis,Bangalore,Completed
+ORD081,PROD013,10,281.66,2025-01-12,Amanda Cook,Houston,Cancelled
+ORD082,PROD013,6,311.6,2024-09-20,Deborah Figuero,Phoenix,Cancelled
+ORD083,PROD018,1,158.9,2025-03-03,Kristina Rodrig,Houston,Cancelled
+ORD084,PROD019,20,330.81,2025-07-09,Brittany Johnso,Mumbai,Cancelled
+ORD085,PROD015,7,260.48,2024-12-22,Brittany Anders,Chicago,Completed
+ORD088,PROD001,2,129.97,2024-09-09,Justin Baxter,Mumbai,Completed
+ORD089,PROD015,14,444.21,2025-03-30,Tammy Young,Houston,Cancelled
+ORD090,PROD016,13,129.55,2024-10-03,Rita Keith,New York,Completed
+ORD091,PROD014,8,96.18,2024-08-10,Tim Patton,Mumbai,Completed
+ORD092,PROD018,8,459.56,2025-01-07,Sharon Cochran,Los Angeles,Cancelled
+ORD093,PROD005,15,337.11,2024-11-12,Michael Reyes,Delhi,Completed
+ORD094,PROD020,17,219.1,2024-08-16,Courtney Velasq,Mumbai,Pending
+ORD095,PROD016,15,137.0,2025-01-26,robert savage,Houston,Shipped
+ORD096,PROD017,16,317.11,2024-10-26,corey murphy,Phoenix,Cancelled
+ORD097,PROD003,10,124.9,2025-07-02,raymond bell,Delhi,Shipped
+ORD098,PROD018,3,77.8,2025-02-14,William Herreга,Houston,Cancelled
+ORD099,PROD005,7,41.47,2025-07-31,Shawn Green,Bangalore,Shipped
+ORD100,PROD018,15,213.73,2025-03-14,Deborah Rodrigu,Houston,Cancelled
