@@ -1,0 +1,5 @@
+# Google Cloud service account keys
+project_root/Code/GOOGLESHEET_ETL/service-account-key.json
+project_root/Code/CSV_ETL/service-account-key.json
+project_root/Code/SQL_server_etl/service-key.json
+project_root/Code/SQL_server_etl/service-account-key.json
